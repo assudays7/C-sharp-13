@@ -1,0 +1,4 @@
+C:\Users\THUNDEROBOT\Desktop\C#\C# week 3\day 4\classtask2\obj\Debug\net9.0\classtask2.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\THUNDEROBOT\Desktop\C#\C# week 3\day 4\classtask2\obj\Debug\net9.0\classtask2.AssemblyInfoInputs.cache
+C:\Users\THUNDEROBOT\Desktop\C#\C# week 3\day 4\classtask2\obj\Debug\net9.0\classtask2.AssemblyInfo.cs
+C:\Users\THUNDEROBOT\Desktop\C#\C# week 3\day 4\classtask2\obj\Debug\net9.0\classtask2.csproj.CoreCompileInputs.cache
